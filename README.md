@@ -1,5 +1,4 @@
 # Passive Fire Protection in Buildings – Technical Guide (GR)
-# Passive Fire Protection in Buildings – Technical Guide (GR)
 
 This repository serves as a technical reference hub for passive fire protection in buildings,
 based on European standards and practical applications by ZNB Systems.
